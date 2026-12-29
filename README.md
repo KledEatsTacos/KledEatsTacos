@@ -38,7 +38,7 @@
 
 ### 🌐 **Social Links**:
 - [LinkedIn](https://www.linkedin.com/in/mustafa-m-a4238b226/) – Let’s connect!  
-- 📧 **Email**: [mustafamasri180@gmail.com](mailto:mustafamasri180@gmail.com) – Ask about anything!
+- 📧 **Email**: [kledeatstacos@gmail.com](mailto:kledeatstacos@gmail.com) – Ask about anything!
 
 ---
 
